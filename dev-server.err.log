@@ -1,0 +1,12 @@
+[browser] ⨯ unhandledRejection: Error: Could not find the table 'public.categories' in the schema cache
+    at jsonFetch (file://C:/Users/COMPUTER DOT COM/Desktop/Stock Managemant And Sale Riport/.next/dev/static/chunks/src_0fa5av3._.js:676:29)
+    at async (file://C:/Users/COMPUTER DOT COM/Desktop/Stock Managemant And Sale Riport/.next/dev/static/chunks/src_0fa5av3._.js:704:29)
+    at async loadAll (file://C:/Users/COMPUTER DOT COM/Desktop/Stock Managemant And Sale Riport/.next/dev/static/chunks/src_0fa5av3._.js:703:25)
+[browser] ⨯ unhandledRejection: Error: Could not find the table 'public.categories' in the schema cache
+    at jsonFetch (file://C:/Users/COMPUTER DOT COM/Desktop/Stock Managemant And Sale Riport/.next/dev/static/chunks/src_0fa5av3._.js:676:29)
+    at async (file://C:/Users/COMPUTER DOT COM/Desktop/Stock Managemant And Sale Riport/.next/dev/static/chunks/src_0fa5av3._.js:704:29)
+    at async loadAll (file://C:/Users/COMPUTER DOT COM/Desktop/Stock Managemant And Sale Riport/.next/dev/static/chunks/src_0fa5av3._.js:703:25)
+[browser] ⨯ unhandledRejection: TypeError: Cannot read properties of null (reading 'reset')
+    at saveResource (file://C:/Users/COMPUTER DOT COM/Desktop/Stock Managemant And Sale Riport/.next/dev/static/chunks/src_0fa5av3._.js:752:29)
+[browser] ⨯ unhandledRejection: TypeError: Cannot read properties of null (reading 'reset')
+    at submit (file://C:/Users/COMPUTER DOT COM/Desktop/Stock Managemant And Sale Riport/.next/dev/static/chunks/src_0fa5av3._.js:1611:29)
